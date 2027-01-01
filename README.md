@@ -3,7 +3,7 @@
 Code and data of the article "Intelligent Peak Load Shaving in Community Microgrids Using
 Reserve-Aware PPO and Hydrogen Energy Storage" (*Energy Storage*). This repository holds the hourly dataset, the complete
 simulation, training and evaluation code, the result files behind every table and figure, and the trained RA-PPO
-policies. The same material is provided as Supporting Information S1 of the article.
+policies.
 
 Authors: Md Momin Hossain, Md Rasel Sarkar, Usha Akter, Moslem Uddin and Md Meftahul Ferdaus.
 
