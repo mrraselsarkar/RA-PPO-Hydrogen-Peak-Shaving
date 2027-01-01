@@ -1,0 +1,11 @@
+{
+  "method": "ppo_direct",
+  "fold": 1,
+  "seed": 44,
+  "best_J_val_usd": 15.549472046453124,
+  "best_step": 475000,
+  "total_steps": 600000,
+  "best_env_steps": 622592,
+  "total_env_steps": 786432,
+  "wall_s": 230.83588767051697
+}

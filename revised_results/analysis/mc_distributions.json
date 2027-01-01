@@ -1,0 +1,20 @@
+{
+  "daily_load_factor_sd": 0.05,
+  "hourly_noise_sd": 0.02,
+  "eta_fc": [
+    0.5,
+    0.62
+  ],
+  "eta_el": [
+    0.58,
+    0.7
+  ],
+  "pv_pr": [
+    0.7,
+    0.88
+  ],
+  "h_init_pct": [
+    40.0,
+    85.0
+  ]
+}

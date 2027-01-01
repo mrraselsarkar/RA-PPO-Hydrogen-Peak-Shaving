@@ -1,0 +1,9 @@
+{
+  "method": "ra_ppo_v1range",
+  "fold": 3,
+  "seed": 44,
+  "best_J_val_usd": 3.9772776395177623,
+  "best_step": 600000,
+  "total_steps": 600000,
+  "wall_s": 275.5128228664398
+}

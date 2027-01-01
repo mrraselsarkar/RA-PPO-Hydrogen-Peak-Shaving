@@ -1,0 +1,11 @@
+{
+  "method": "ra_ppo_lvlm_lift",
+  "fold": 2,
+  "seed": 901,
+  "best_J_val_usd": 57.35070777875005,
+  "best_step": 275000,
+  "total_steps": 600000,
+  "best_env_steps": 360448,
+  "total_env_steps": 786432,
+  "wall_s": 232.1379678249359
+}

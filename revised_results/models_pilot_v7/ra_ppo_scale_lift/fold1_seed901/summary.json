@@ -1,0 +1,11 @@
+{
+  "method": "ra_ppo_scale_lift",
+  "fold": 1,
+  "seed": 901,
+  "best_J_val_usd": 57.84414515499392,
+  "best_step": 275000,
+  "total_steps": 600000,
+  "best_env_steps": 360448,
+  "total_env_steps": 786432,
+  "wall_s": 190.7082917690277
+}

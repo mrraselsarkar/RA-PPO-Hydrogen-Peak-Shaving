@@ -1,0 +1,11 @@
+{
+  "method": "ra_sac",
+  "fold": 1,
+  "seed": 22,
+  "best_J_val_usd": 61.22584358159003,
+  "best_step": 25000,
+  "total_steps": 300000,
+  "best_env_steps": 25000,
+  "total_env_steps": 300000,
+  "wall_s": 5049.955376625061
+}

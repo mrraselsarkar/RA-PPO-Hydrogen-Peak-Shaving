@@ -1,0 +1,12 @@
+{
+  "cpu": "Intel(R) Core(TM) Ultra 7 265KF",
+  "threads": 1,
+  "actor_params": 70145,
+  "policy_params_total": 140291,
+  "actor_float32_kb": 274.00390625,
+  "model_zip_kb": 1677.302734375,
+  "actor_macs": 69632,
+  "torch_forward_us": 28.6745149998751,
+  "numpy_forward_us": 9.433260000514565,
+  "full_step_us": 160.46706989600938
+}

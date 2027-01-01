@@ -1,0 +1,11 @@
+{
+  "method": "ra_ppo_nofloor",
+  "fold": 1,
+  "seed": 22,
+  "best_J_val_usd": 67.47064361388985,
+  "best_step": 425000,
+  "total_steps": 600000,
+  "best_env_steps": 557056,
+  "total_env_steps": 786432,
+  "wall_s": 236.90571284294128
+}
